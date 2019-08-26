@@ -30,7 +30,7 @@ pickr.on('save', (color, instance) => {
 });
 ```
 
-Where `pickr` is a reference to your `pickr` object that you created with `Pickr.Create()`. Then, all we need to do is hide our helper `input[type=text]` with a little css rule:
+Where `pickr` is a reference to your `pickr` object that you created with `Pickr.create()`. Then, all we need to do is hide our helper `input[type=text]` with a little css rule:
 
 ```CSS
 .color-value {
