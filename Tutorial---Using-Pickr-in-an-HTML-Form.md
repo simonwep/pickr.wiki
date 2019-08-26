@@ -1,4 +1,4 @@
-![](https://imgur.com/YxoiCyF)
+<img width="561" alt="Screen Shot 2019-08-26 at 1 15 14 PM" src="https://user-images.githubusercontent.com/41436820/63709079-1a68a200-c804-11e9-9a65-64485fe2f8b8.png">
 
 A [common issue](https://github.com/Simonwep/pickr/issues/140) that [we receive](https://github.com/Simonwep/pickr/issues/123) concerns [using `pickr` as an input for HTML forms](https://github.com/Simonwep/pickr/issues/110).
 
